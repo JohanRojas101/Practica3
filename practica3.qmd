@@ -3,3 +3,5 @@ title: "Practica 3 -Ejercicios"
 Author: "Johan Rojas"
 ---
 {{< include ejercicios/nodo_sensor.md >}}
+
+{{< include ejercicios/mermaid.qmd >}}

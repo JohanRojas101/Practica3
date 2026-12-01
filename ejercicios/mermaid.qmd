@@ -1,0 +1,25 @@
+## Diagrama en Mermaid
+```{mermaid}
+%%| label: fig-telemetria
+%%| fig-cap: "Esquema general de telemetría vía WiFi"
+flowchart LR
+    T(Sensor temperatura) --> M(Microcontroladora)
+    H(Sensor humedad) --> M
+    P(Sensor presion) --> M
+    M --> W(Wifi) --> S(Servidor)
+
+```
+
+```{mermaid}
+%%| label: fig-desarollo
+%%| fig-cap: "Proceso de desarrollo de hardware"
+flowchart LR
+   A(["Inicio"]) --> B["Definir requisitos"]
+   B --> C["Diseño de circuito y PCB"]
+   C --> D["Montaje y programacion"]
+   D --> Es{"¿Funciona?"}
+   E --> NO --> C
+   E --> SI --> F["Documentacion"]
+   F --> G(["FIN"])
+
+```
