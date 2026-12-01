@@ -44,4 +44,4 @@ Para verificar el funcionamiento inicial en laboratorio, sigue este orden:
 
 Para consultar el mapa completo de pines y registros, revisa la documentación oficial de Espressif.
 
-![Nodo sensor IoT](../imagenes/nodo_iot.jpg){#fig-nodo}
+![Diagrama de bloques del nodo IoT — Arquitectura del sistema](../imagenes/nodo_iot.jpg){#fig-nodo}
