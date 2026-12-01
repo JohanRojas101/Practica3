@@ -1,0 +1,15 @@
+lang: es
+number-sections: true
+
+# Configuración de salida por formato
+format:
+  pdf:
+    documentclass: scrartcl
+    fontsize: 11pt
+    toc: true
+
+# Lista de palabras clave del documento
+keywords:
+  - Markdown
+  - LaTeX
+  - YAML
