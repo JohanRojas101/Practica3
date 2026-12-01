@@ -1,5 +1,6 @@
 # Diagramas en Mermaid
 
+
 ```{mermaid}
 %%| label: fig-telemetria
 %%| fig-cap: "Esquema general de telemetría vía WiFi"
@@ -12,6 +13,7 @@ flowchart LR
     classDef caja fill:#e3f2fd,stroke:#c5d9ee,color:#0d47a1
     class T,H,P,M,W,S caja
 ```
+
 
 ```{mermaid}
 %%| label: fig-desarrollo
