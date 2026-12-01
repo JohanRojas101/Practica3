@@ -40,6 +40,7 @@ Para verificar el funcionamiento inicial en laboratorio, sigue este orden:
 
 ---
 
+
 ### Referencias y esquema
 
 Para consultar el mapa completo de pines y registros, revisa la documentación oficial de Espressif.
