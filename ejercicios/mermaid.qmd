@@ -1,25 +1,38 @@
-## Diagrama en Mermaid
+## Diagramas en Mermaid
+
 ```{mermaid}
 %%| label: fig-telemetria
 %%| fig-cap: "Esquema general de telemetría vía WiFi"
 flowchart LR
-    T(Sensor temperatura) --> M(Microcontroladora)
-    H(Sensor humedad) --> M
-    P(Sensor presion) --> M
-    M --> W(Wifi) --> S(Servidor)
+    T("Sensor temperatura") --> M("Microcontrolador")
+    H("Sensor humedad") --> M
+    P("Sensor presión") --> M
+    M --> W("WiFi") --> S("Servidor")
 
+    classDef caja fill:#e3f2fd,stroke:#c5d9ee,color:#0d47a1
+    class T,H,P,M,W,S caja
 ```
 
 ```{mermaid}
-%%| label: fig-desarollo
+%%| label: fig-desarrollo
 %%| fig-cap: "Proceso de desarrollo de hardware"
-flowchart LR
-   A(["Inicio"]) --> B["Definir requisitos"]
-   B --> C["Diseño de circuito y PCB"]
-   C --> D["Montaje y programacion"]
-   D --> Es{"¿Funciona?"}
-   E --> NO --> C
-   E --> SI --> F["Documentacion"]
-   F --> G(["FIN"])
+flowchart TD
+    A(["Inicio"]) --> B["Definir requisitos"]
+    B --> C["Diseño de circuito y PCB"]
+    C --> D["Montaje y programación"]
+    D --> E{"¿Funciona?"}
+    E --> |No| C
+    E --> |Sí| F["Documentación"]
+    F --> G(["Fin"])
 
+    classDef amarillo fill:#f6d33c,stroke:none,color:#333
+    classDef azul fill:#3b78c2,stroke:none,color:#fff
+    classDef verde fill:#4caf6a,stroke:none,color:#fff
+    classDef rojo fill:#d9363e,stroke:none,color:#fff
+    classDef morado fill:#8e44ad,stroke:none,color:#fff
+    class A amarillo
+    class B,C azul
+    class D verde
+    class E rojo
+    class F,G morado
 ```
