@@ -38,7 +38,7 @@ GND ).
 ### Referencias y esquema
 Para consultar el mapa completo de pines y registros, revisa la documentación oficial de Espressif.
 
-```mermaid
+```{mermaid}
 flowchart LR
     A[Panel Solar] --> B[Bateria LiPo]
     B --> C[Regulador LDO 3,3 V]
