@@ -1,6 +1,6 @@
-## Sintaxis JSON
+# Sintaxis JSON
 
-### Depuración de sintaxis JSON
+## Depuración de sintaxis JSON
 
 ```json
 {
@@ -11,7 +11,7 @@
 }
 ```
 
-### Modelo de telemetría ampliado del JSON NODO-TELEMETRIA-01
+## Modelo de telemetría ampliado del JSON NODO-TELEMETRIA-01
 
 ```json
 {
