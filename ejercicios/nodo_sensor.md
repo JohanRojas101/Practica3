@@ -45,13 +45,8 @@ GND ).
 
 ### Referencias y esquema
 Para consultar el mapa completo de pines y registros, revisa la documentación oficial de Espressif.
+![Nodo sensor IoT](imagenes/nodo_iot.jpg){width=90%}
 
-```{mermaid}
-flowchart LR
-    A[Panel Solar] --> B[Bateria LiPo]
-    B --> C[Regulador LDO 3,3 V]
-    C --> D["Microcontrolador + RF"]
-    D --> E["Sensor temp/ Humedad"]
-    E --> F["Puerto USB-UART"]
-```
+---
+
 > Diagrama de bloques del nodo IoT — Arquitectura del sistema
