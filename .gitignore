@@ -1,12 +1,9 @@
-
 /.quarto/
 **/*.quarto_ipynb
 practica3_files/
-practica3.html/
-practica3.pdf/
-practica3.pdf
 practica3.html
+practica3.tex
+practica3.log
 ejercicios/mermaid.html
-ejercicios/mermaid_files
-prueba-rf.json
+ejercicios/mermaid_files/
 prueba_rf.json
