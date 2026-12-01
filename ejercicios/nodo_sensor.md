@@ -2,7 +2,7 @@
 
 Este documento describe la arquitectura básica de un nodo sensor inalámbrico diseñado para la monitorización ambiental en exteriores. El sistema ha sido optimizado para operar en modo *ultra-low power*, garantizando una autonomía superior a un año sin necesidad de mantenimiento. **Bajo ninguna circunstancia debe alimentarse el módulo con una tensión superior a 3,6 V en corriente continua.**
 
-***
+
 
 ## Principio de diseño
 
@@ -26,7 +26,7 @@ Para verificar el funcionamiento inicial en laboratorio, sigue este orden:
 3. Cargar el firmware base y abrir el monitor serie a 115200 baudios.
 4. Verificar la recepción de la primera trama de telemetría.
 
-***
+---
 
 ### Perfil de consumo eléctrico
 
@@ -38,7 +38,7 @@ Para verificar el funcionamiento inicial en laboratorio, sigue este orden:
 
 : Perfil de consumo del nodo {#tbl-consumo}
 
-***
+---
 
 ### Referencias y esquema
 
