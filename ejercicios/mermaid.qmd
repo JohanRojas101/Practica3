@@ -1,4 +1,4 @@
-## Diagramas en Mermaid
+# Diagramas en Mermaid
 
 ```{mermaid}
 %%| label: fig-telemetria
