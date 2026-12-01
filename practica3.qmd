@@ -1,6 +1,6 @@
 ---
 title: "Practica 3 -Ejercicios"
-Author: "Johan Rojas"
+author: "Johan Rojas"
 
 ---
 {{< include ejercicios/nodo_sensor.md >}}
