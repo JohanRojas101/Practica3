@@ -50,3 +50,4 @@ Para consultar el mapa completo de pines y registros, revisa la documentación o
 ---
 
 > Diagrama de bloques del nodo IoT — Arquitectura del sistema
+
