@@ -1,7 +1,9 @@
 ---
-title: "Práctica 3 -Ejercicios"
+title: "Práctica 3 - Ejercicios"
 author: "Johan Rojas"
 ---
+
+{{< include capitulos/introduccion.md >}}
 
 {{< include ejercicios/nodo_sensor.md >}}
 
@@ -10,3 +12,5 @@ author: "Johan Rojas"
 {{< include ejercicios/ecuacionesLatex.md >}}
 
 {{< include ejercicios/json.md >}}
+
+{{< include capitulos/yaml.md >}}
