@@ -12,9 +12,9 @@ format:
     documentclass: scrartcl
     fontsize: 11pt
     toc: true
-    lof: true
     fig-pos: "H"
-
+    lof: true
+    tbl-pos: "H"
 # Lista de palabras clave del documento
 keywords:
   - Markdown
